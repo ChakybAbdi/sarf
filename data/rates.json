@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:35:24.975Z",
+  "updated": "2026-12-13T22:03:54.317Z",
   "note": "Taux indicatifs agrégés de sources publiques. Le marché parallèle varie selon la ville et la négociation.",
   "sources": [
     {
@@ -21,53 +21,53 @@
   "rates": {
     "EUR": {
       "parallel": {
-        "buy": 275.83,
+        "buy": 276,
         "sell": 278,
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "src": "exchangedz"
       },
       "official": {
-        "mid": 150.12,
-        "asOf": "2026-12-12",
+        "mid": 149.8,
+        "asOf": "2026-12-13",
         "src": "boa"
       }
     },
     "USD": {
       "parallel": {
-        "buy": 250,
-        "sell": 252.67,
-        "asOf": "2026-12-12",
+        "buy": 251,
+        "sell": 254.33,
+        "asOf": "2026-12-13",
         "src": "exchangedz"
       },
       "official": {
-        "mid": 138.96,
-        "asOf": "2026-12-12",
+        "mid": 138.88,
+        "asOf": "2026-12-13",
         "src": "boa"
       }
     },
     "GBP": {
       "parallel": {
-        "buy": 316,
-        "sell": 319.33,
-        "asOf": "2026-12-12",
+        "buy": 314.33,
+        "sell": 318.33,
+        "asOf": "2026-12-13",
         "src": "exchangedz"
       },
       "official": {
-        "mid": 179.79,
-        "asOf": "2026-12-12",
+        "mid": 179.5,
+        "asOf": "2026-12-13",
         "src": "boa"
       }
     },
     "CAD": {
       "parallel": {
         "buy": 174.5,
-        "sell": 176.83,
-        "asOf": "2026-12-12",
+        "sell": 176.67,
+        "asOf": "2026-12-13",
         "src": "exchangedz"
       },
       "official": {
-        "mid": 96.71,
-        "asOf": "2026-12-12",
+        "mid": 96.58,
+        "asOf": "2026-12-13",
         "src": "boa"
       }
     }
@@ -240,6 +240,11 @@
         "d": "2026-12-12",
         "buy": 275.83,
         "sell": 278
+      },
+      {
+        "d": "2026-12-13",
+        "buy": 276,
+        "sell": 278
       }
     ],
     "USD": [
@@ -400,6 +405,11 @@
         "d": "2026-12-12",
         "buy": 250,
         "sell": 252.67
+      },
+      {
+        "d": "2026-12-13",
+        "buy": 251,
+        "sell": 254.33
       }
     ],
     "GBP": [
@@ -552,6 +562,11 @@
         "d": "2026-12-12",
         "buy": 316,
         "sell": 319.33
+      },
+      {
+        "d": "2026-12-13",
+        "buy": 314.33,
+        "sell": 318.33
       }
     ],
     "CAD": [
@@ -704,6 +719,11 @@
         "d": "2026-12-12",
         "buy": 174.5,
         "sell": 176.83
+      },
+      {
+        "d": "2026-12-13",
+        "buy": 174.5,
+        "sell": 176.67
       }
     ]
   }
