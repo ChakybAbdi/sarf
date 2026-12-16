@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:30:58.932Z",
+  "updated": "2026-12-16T17:27:56.742Z",
   "note": "Taux indicatifs agrégés de sources publiques. Le marché parallèle varie selon la ville et la négociation.",
   "sources": [
     {
@@ -21,13 +21,13 @@
   "rates": {
     "EUR": {
       "parallel": {
-        "buy": 276.5,
-        "sell": 278.33,
+        "buy": 276.33,
+        "sell": 278,
         "asOf": "2026-12-16",
         "src": "exchangedz"
       },
       "official": {
-        "mid": 149.28,
+        "mid": 149.82,
         "asOf": "2026-12-16",
         "src": "boa"
       }
@@ -40,7 +40,7 @@
         "src": "exchangedz"
       },
       "official": {
-        "mid": 138.78,
+        "mid": 139.97,
         "asOf": "2026-12-16",
         "src": "boa"
       }
@@ -48,25 +48,25 @@
     "GBP": {
       "parallel": {
         "buy": 315,
-        "sell": 318.33,
+        "sell": 318,
         "asOf": "2026-12-16",
         "src": "exchangedz"
       },
       "official": {
-        "mid": 178.74,
+        "mid": 178.63,
         "asOf": "2026-12-16",
         "src": "boa"
       }
     },
     "CAD": {
       "parallel": {
-        "buy": 175,
-        "sell": 177,
+        "buy": 174.83,
+        "sell": 176.67,
         "asOf": "2026-12-16",
         "src": "exchangedz"
       },
       "official": {
-        "mid": 96.28,
+        "mid": 96.75,
         "asOf": "2026-12-16",
         "src": "boa"
       }
@@ -253,8 +253,8 @@
       },
       {
         "d": "2026-12-16",
-        "buy": 276.5,
-        "sell": 278.33
+        "buy": 276.33,
+        "sell": 278
       }
     ],
     "USD": [
@@ -596,7 +596,7 @@
       {
         "d": "2026-12-16",
         "buy": 315,
-        "sell": 318.33
+        "sell": 318
       }
     ],
     "CAD": [
@@ -762,8 +762,8 @@
       },
       {
         "d": "2026-12-16",
-        "buy": 175,
-        "sell": 177
+        "buy": 174.83,
+        "sell": 176.67
       }
     ]
   }
